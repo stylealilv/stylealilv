@@ -25,7 +25,7 @@ I'm a passionate developer exploring the world of programming and technology. We
 - Learning new technologies
 - Contributing to open-source projects
 - Building meaningful applications
-- Being a good Mobile App Developer
+- Being a good Mobile App Developer and Game Developer
 
 ---
 ⭐️ From [stylealilv](https://github.com/stylealilv) 
