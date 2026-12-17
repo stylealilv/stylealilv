@@ -4,10 +4,10 @@
 I'm a passionate developer exploring the world of programming and technology. Welcome to my GitHub profile!
 
 ## 🛠️ Tech Stack
-- **Languages**: C++, Python, JavaScript, Dart, Java
+- **Languages**: C++, Python, JavaScript, Dart, Java, C#
 - **Frontend**: CSS, HTML, JS, ReactJS, NextJS, TailwindCSS
 - **Backend**: Node.js, Java
-- **Tools & Technologies**: Git, GitHub
+- **Tools & Technologies**: Git, GitHub, Unity, FLask, Figma
 
 
 ## 🌟 Featured Projects
