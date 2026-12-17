@@ -17,6 +17,7 @@ I'm a passionate developer exploring the world of programming and technology. We
 - [Socket](https://github.com/stylealilv/Socket) - Python Socket Programming
 - [grocery-apps](https://github.com/stylealilv/grocery-apps) - Python Web with FLask server
 - [SurvivalArena](https://github.com/stylealilv/SurvivalArena) - Action Game
+- [PeekOrDie](https://github.com/stylealilv/PeekOrDie) - Stealth 2D Game
 
 ## 📫 Connect with Me
 - GitHub: [@stylealilv](https://github.com/stylealilv)
